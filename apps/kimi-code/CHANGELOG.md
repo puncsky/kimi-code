@@ -1,5 +1,11 @@
 # @moonshot-ai/kimi-code
 
+## 0.36.1
+
+### Patch Changes
+
+- [#2876](https://github.com/MoonshotAI/kimi-code/pull/2876) [`5912d4c`](https://github.com/MoonshotAI/kimi-code/commit/5912d4c7d19d68975e85b007976b1bef59edae5c) Thanks [@7Sageer](https://github.com/7Sageer)! - Fix repeated file-watcher errors on Windows when the workspace is a drive root (such as `E:\`) or a UNC network share.
+
 ## 0.36.0
 
 ### Minor Changes
